@@ -1,0 +1,36 @@
+{
+    "name": "libvox",
+    "version": "1.0.0",
+    "description": "Dialogic VOX (OKI ADPCM) decoder",
+    "filters": [
+        "voxdec"
+    ],
+    "help": "This filter decodes headerless Dialogic VOX files (OKI ADPCM, mono) to 16-bit PCM, at 8000 Hz since the file does not carry its rate.",
+    "support": [
+        "audio"
+    ],
+    "sources": "https://github.com/Bevara/libvox",
+    "filter_source": {
+        "voxdec": "dec_vox.c"
+    },
+    "extension": {
+        "vox": "audio"
+    },
+    "using": [
+        "mm_solver_minimal_1.0.1",
+        "mm_solver_1.0.1",
+        "mm_solver_1.0.2",
+        "mm_solver_1.0.3",
+        "mm_solver_1.0.4",
+        "mm_solver_1.0.5",
+        "mm_solver_1.0.6",
+        "mm_solver_1.0.7",
+        "mm_solver_1.0.8",
+        "mm_solver_1.0.9"
+    ],
+    "patents": {
+        "status": "expired",
+        "note": "Dialogic/OKI ADPCM (1988)",
+        "checked": "2026-12-09"
+    }
+}
